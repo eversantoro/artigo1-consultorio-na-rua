@@ -1,0 +1,2 @@
+violentos: pares célula x turno 3591 | sem ocorrência 0.011 | níveis {1: 0.248, 2: 0.196, 3: 0.163, 4: 0.2, 5: 0.192}
+pessoa: pares célula x turno 3591 | sem ocorrência 0.293 | níveis {1: 0.293, 2: 0.332, 4: 0.188, 5: 0.186}

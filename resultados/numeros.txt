@@ -1,0 +1,208 @@
+﻿
+===== instâncias e pares
+            n       pares       eleg  eleg_min  eleg_max  sem_eleg
+familia                                                           
+gamma_0    30  116.933333  27.200000      16.0      38.0         0
+gamma_neg  30  116.933333  27.200000      16.0      38.0         0
+gamma_pos  30  116.933333  27.200000      16.0      38.0         0
+sad        30   82.500000  23.733333      19.0      28.0         0
+sp         21   78.523810   3.000000       0.0       8.0         8
+total 141
+
+===== Tabela de planos (justos + rodízio)
+                                valor    cob  risco   acima   eleg    n
+politica plano                                                         
+reforco  densidade              0.859  0.483  3.199   8.638  0.575  141
+         densidade_custo        0.936  0.484  2.910   4.674  0.594  141
+         densidade_filtro       0.913  0.398  2.617   0.000  0.506  141
+         exato                  1.000  0.491  2.688   2.723  0.673  141
+         exato_f1               0.901  0.585  2.907   6.114  1.000  123
+         indice                 1.000  0.490  2.687   2.688  0.672  141
+         indice_filtro          0.948  0.419  2.512   0.000  0.557  141
+         rodizio                0.897  0.578  2.995   6.773  0.983  141
+         vulnerabilidade        0.784  0.561  3.201   8.369  0.694  141
+         vulnerabilidade_custo  0.842  0.562  2.953   4.929  0.712  141
+rotina   densidade              0.944  0.538  3.194  12.965  0.653  141
+         densidade_custo        0.944  0.538  3.194  12.965  0.653  141
+         densidade_filtro       0.841  0.398  2.617   0.000  0.506  141
+         exato                  1.000  0.569  2.994  10.532  0.747  141
+         exato_f1               0.961  0.639  3.082  11.355  1.000  141
+         indice                 1.000  0.569  2.994  10.532  0.747  141
+         indice_filtro          0.874  0.419  2.512   0.000  0.557  141
+         rodizio                0.961  0.639  3.082  11.355  1.000  141
+         vulnerabilidade        0.852  0.611  3.228  12.865  0.780  141
+         vulnerabilidade_custo  0.852  0.611  3.228  12.865  0.780  141
+
+===== Tabela de planos, só SP
+                                valor    cob  risco   acima   eleg   n
+politica plano                                                        
+reforco  densidade              0.840  0.541  4.026  13.000  0.847  21
+         densidade_custo        0.909  0.548  3.738   9.762  0.825  21
+         densidade_filtro       0.700  0.281  3.011   0.000  0.258  21
+         exato                  1.000  0.569  3.445   7.905  0.954  21
+         exato_f1               0.998  0.580  3.453   8.000  1.000  21
+         indice                 1.000  0.569  3.445   7.905  0.954  21
+         indice_filtro          0.729  0.282  2.843   0.000  0.291  21
+         rodizio                0.998  0.580  3.453   8.000  1.000  21
+         vulnerabilidade        0.595  0.859  4.030  11.524  1.000  21
+         vulnerabilidade_custo  0.603  0.855  3.935  10.238  0.990  21
+rotina   densidade              0.916  0.620  4.014  22.190  0.892  21
+         densidade_custo        0.916  0.620  4.014  22.190  0.892  21
+         densidade_filtro       0.620  0.281  3.011   0.000  0.258  21
+         exato                  1.000  0.647  3.755  19.429  0.963  21
+         exato_f1               1.000  0.657  3.757  19.524  1.000  21
+         indice                 1.000  0.647  3.755  19.429  0.963  21
+         indice_filtro          0.646  0.282  2.843   0.000  0.291  21
+         rodizio                1.000  0.657  3.757  19.524  1.000  21
+         vulnerabilidade        0.620  0.913  4.071  20.333  1.000  21
+         vulnerabilidade_custo  0.620  0.913  4.071  20.333  1.000  21
+
+===== Tabela de planos, sintéticas
+                                valor    cob  risco   acima   eleg    n
+politica plano                                                         
+reforco  densidade              0.862  0.473  3.054   7.875  0.546  120
+         densidade_custo        0.941  0.472  2.765   3.783  0.569  120
+         densidade_filtro       0.950  0.419  2.554   0.000  0.532  120
+         exato                  1.000  0.477  2.555   1.817  0.643  120
+         exato_f1               0.881  0.586  2.794   5.725  1.000  102
+         indice                 1.000  0.476  2.554   1.775  0.641  120
+         indice_filtro          0.986  0.443  2.459   0.000  0.586  120
+         rodizio                0.879  0.577  2.915   6.558  0.982  120
+         vulnerabilidade        0.817  0.509  3.056   7.817  0.661  120
+         vulnerabilidade_custo  0.884  0.511  2.781   4.000  0.682  120
+rotina   densidade              0.949  0.524  3.051  11.350  0.627  120
+         densidade_custo        0.949  0.524  3.051  11.350  0.627  120
+         densidade_filtro       0.880  0.419  2.554   0.000  0.532  120
+         exato                  1.000  0.555  2.860   8.975  0.723  120
+         exato_f1               0.954  0.636  2.964   9.925  1.000  120
+         indice                 1.000  0.555  2.860   8.975  0.723  120
+         indice_filtro          0.914  0.443  2.459   0.000  0.586  120
+         rodizio                0.954  0.636  2.964   9.925  1.000  120
+         vulnerabilidade        0.892  0.558  3.080  11.558  0.756  120
+         vulnerabilidade_custo  0.892  0.558  3.080  11.558  0.756  120
+
+===== índice/r igual ao exato
+rotina iguais: 141 de 141 | perda máx 0.00000 | SP iguais: 21
+reforco iguais: 136 de 141 | perda máx 0.00048 | SP iguais: 21
+perda máx do índice por variação (experimentos.py):
+variacao  politica
+base      reforco     0.00048
+          rotina      0.00000
+equipes1  reforco     0.00285
+          rotina      0.00000
+equipes3  reforco     0.00079
+          rotina      0.00000
+p3.5      reforco     0.00255
+          rotina      0.00000
+p4.5      reforco     0.00066
+          rotina      0.00000
+Name: perda, dtype: float64
+
+===== perdas das regras (1 - rel)
+rotina densidade perda 0.0555 [0.0499; 0.0615] n=141 | fam {'gamma_0': 0.0374, 'gamma_neg': 0.0369, 'gamma_pos': 0.0342, 'sad': 0.0938, 'sp': 0.0837} | acima 12.96
+rotina densidade_custo perda 0.0555 [0.0499; 0.0614] n=141 | fam {'gamma_0': 0.0374, 'gamma_neg': 0.0369, 'gamma_pos': 0.0342, 'sad': 0.0938, 'sp': 0.0837} | acima 12.96
+rotina vulnerabilidade perda 0.1485 [0.1267; 0.1732] n=141 | fam {'gamma_0': 0.1097, 'gamma_neg': 0.1176, 'gamma_pos': 0.0962, 'sad': 0.1083, 'sp': 0.3801} | acima 12.87
+rotina vulnerabilidade_custo perda 0.1485 [0.1270; 0.1743] n=141 | fam {'gamma_0': 0.1097, 'gamma_neg': 0.1176, 'gamma_pos': 0.0962, 'sad': 0.1083, 'sp': 0.3801} | acima 12.87
+reforco densidade perda 0.1413 [0.1294; 0.1532] n=141 | fam {'gamma_0': 0.118, 'gamma_neg': 0.0556, 'gamma_pos': 0.1806, 'sad': 0.1977, 'sp': 0.1603} | acima 8.64
+reforco densidade_custo perda 0.0637 [0.0570; 0.0711] n=141 | fam {'gamma_0': 0.0427, 'gamma_neg': 0.0349, 'gamma_pos': 0.049, 'sad': 0.1092, 'sp': 0.091} | acima 4.67
+reforco vulnerabilidade perda 0.2163 [0.1955; 0.2399] n=141 | fam {'gamma_0': 0.1834, 'gamma_neg': 0.1444, 'gamma_pos': 0.1893, 'sad': 0.216, 'sp': 0.4047} | acima 8.37
+reforco vulnerabilidade_custo perda 0.1579 [0.1360; 0.1838] n=141 | fam {'gamma_0': 0.1177, 'gamma_neg': 0.1137, 'gamma_pos': 0.104, 'sad': 0.1292, 'sp': 0.3968} | acima 4.93
+
+===== recusa x reforço (denominador: ótimo da rotina)
+recusa 0.8742 reforço 0.9106 dif 0.0364 [0.0205; 0.0555] n=141
+           recusa  reforco     dif  dif_max  dif_min
+familia                                             
+gamma_0    0.9504   0.9542  0.0037   0.0555   0.0000
+gamma_neg  0.9984   0.9984  0.0000   0.0000   0.0000
+gamma_pos  0.7947   0.8276  0.0329   0.1150   0.0000
+sad        0.9128   0.9194  0.0066   0.0128   0.0018
+sp         0.6464   0.8290  0.1826   0.6773   0.0000
+sad IC dif: 0.0066 [0.0056; 0.0077] n=30
+gamma_neg IC dif: 0.0000 [0.0000; 0.0000] n=30
+gamma_0 IC dif: 0.0037 [0.0005; 0.0082] n=30
+gamma_pos IC dif: 0.0329 [0.0227; 0.0441] n=30
+sp IC dif: 0.1826 [0.0910; 0.2831] n=21
+risco recusa 2.51 acima 0.00 | risco reforço 2.69 acima 2.72
+w_seg=0, reforço: acima 4.20 | rotina exato acima 10.53
+SP: recusa por território: [0.0, 0.435, 0.179, 0.824, 0.0, 0.752, 0.039, 0.701, 0.56, 0.901, 0.225, 0.994, 1.0, 0.725, 0.995, 0.864, 0.852, 0.937, 0.63, 1.0, 0.962]
+SP: reforço por território: [0.594, 0.736, 0.701, 0.896, 0.677, 0.883, 0.579, 0.802, 0.891, 0.903, 0.606, 0.994, 1.0, 0.783, 0.995, 0.881, 0.863, 0.939, 0.724, 1.0, 0.962]
+
+===== equidade
+  familia politica  f  viavel  concorda  Bmin_med  Bmin_min  Bmin_max   PE  PEmax  n_PE  n
+  gamma_0  reforco  1    0.83       1.0      32.0        16        47 12.0   25.6    25 30
+  gamma_0  reforco  2    0.07       1.0      64.0        32        94  6.1    6.9     2 30
+  gamma_0   rotina  1    1.00       1.0      28.0        16        38  5.0   10.5    30 30
+  gamma_0   rotina  2    0.13       1.0      56.0        32        76 11.6   25.0     4 30
+gamma_neg  reforco  1    1.00       1.0      29.0        16        40  9.4   26.1    30 30
+gamma_neg  reforco  2    0.07       1.0      58.0        32        80  8.3   10.9     2 30
+gamma_neg   rotina  1    1.00       1.0      28.0        16        38  5.6   11.9    30 30
+gamma_neg   rotina  2    0.13       1.0      56.0        32        76 12.8   26.1     4 30
+gamma_pos  reforco  1    0.60       1.0      39.0        22        62 12.7   27.5    18 30
+gamma_pos  reforco  2    0.00       1.0      78.0        44       124  NaN    NaN     0 30
+gamma_pos   rotina  1    1.00       1.0      28.0        16        38  4.3    9.6    30 30
+gamma_pos   rotina  2    0.13       1.0      56.0        32        76 10.2   21.6     4 30
+      sad  reforco  1    0.97       1.0      32.0        26        39 13.9   25.8    29 30
+      sad  reforco  2    0.00       1.0      64.0        52        78  NaN    NaN     0 30
+      sad   rotina  1    1.00       1.0      24.0        19        28  3.3    7.0    30 30
+      sad   rotina  2    0.03       1.0      48.0        38        56  8.1    8.1     1 30
+       sp  reforco  1    1.00       1.0       2.0         0        16  0.4    2.2    13 21
+       sp  reforco  2    1.00       1.0       4.0         0        32  1.9    7.7    13 21
+       sp   rotina  1    1.00       1.0       1.0         0         8  0.1    0.6    13 21
+       sp   rotina  2    1.00       1.0       2.0         0        16  0.3    2.0    13 21
+rotina PE f=1 todas: 0.0412 [0.0367; 0.0459] n=133 | sintéticas: 0.0456 [0.0412; 0.0501] n=120 | máx 0.1194
+reforco PE f=1 todas: 0.1060 [0.0933; 0.1185] n=115 | sintéticas: 0.1190 [0.1071; 0.1309] n=102 | máx 0.2753
+reforço f=1 inviáveis: 18 {'gamma_pos': 12, 'gamma_0': 5, 'sad': 1} | rodízio visita 0.878 (mín 0.711) | sem visita média 4.0 mediana 3 máx 11
+plano sem piso, rotina: elegíveis visitados 0.747 (sem SP 0.723)
+equipes1 {'reforco': {'sum': 25, 'size': 141}, 'rotina': {'sum': 34, 'size': 141}} | SP: {'reforco': 21, 'rotina': 21}
+equipes3 {'reforco': {'sum': 139, 'size': 141}, 'rotina': {'sum': 141, 'size': 141}} | SP: {'reforco': 21, 'rotina': 21}
+
+===== arrependimento (%)
+                    medio  maximo
+familia   politica               
+gamma_0   reforco     1.7    13.4
+          rotina      2.1    21.9
+gamma_neg reforco     1.0    12.4
+          rotina      1.1    13.8
+gamma_pos reforco     3.3    28.6
+          rotina      3.4    36.3
+sad       reforco     1.3     7.4
+          rotina      1.4    13.4
+sp        reforco     3.4    45.9
+          rotina      3.6    60.9
+
+===== sensibilidade: preço do piso f=1 (exato vs exato_f1), instâncias com elegíveis
+politica   reforco  rotina
+variacao                  
+c_24          13.1     7.0
+c_6            9.5     1.5
+kappa_3       12.3     NaN
+nu_3           1.1    12.7
+nu_7           3.8     0.6
+theta_0.5      6.3     1.7
+theta_0.9     19.3     9.4
+politica   reforco  rotina
+variacao                  
+c_24          0.87    1.00
+c_6           0.87    1.00
+kappa_3       0.52     NaN
+nu_3          0.15    0.34
+nu_7          1.00    1.00
+theta_0.5     0.87    1.00
+theta_0.9     0.87    1.00
+
+===== limiar e equipes (alocacao)
+p3.5 acima reforço: {'densidade': 10.4, 'modelo': 4.3} | f=1 viável: {'reforco': 0.75, 'rotina': 1.0}
+base acima reforço: {'densidade': 8.6, 'modelo': 2.7} | f=1 viável: {'reforco': 0.87, 'rotina': 1.0}
+p4.5 acima reforço: {'densidade': 6.8, 'modelo': 2.1} | f=1 viável: {'reforco': 0.94, 'rotina': 1.0}
+equipes1 acima reforço: {'densidade': 4.2, 'modelo': 0.7} | f=1 viável: {'reforco': 0.18, 'rotina': 0.24}
+equipes3 acima reforço: {'densidade': 11.9, 'modelo': 5.5} | f=1 viável: {'reforco': 0.99, 'rotina': 1.0}
+
+===== certificação
+           n  mesmo_valor
+familia                  
+gamma_0    6         True
+gamma_neg  6         True
+gamma_pos  6         True
+sad        6         True
+sp         6         True
+maior diferença de valor MILP x exato: 0.0 | iguais: 30 de 30

@@ -1,0 +1,5 @@
+rotina densidade: média 0.0555 IC [0.0489; 0.0632] n=141 clusters=81
+rotina PE sintéticas: média 0.0456 IC [0.0385; 0.0529] n=120 clusters=60
+reforco densidade: média 0.1413 IC [0.1308; 0.1530] n=141 clusters=81
+reforco dens_custo: média 0.0637 IC [0.0557; 0.0732] n=141 clusters=81
+reforco PE sintéticas: média 0.1190 IC [0.1034; 0.1351] n=102 clusters=59

@@ -1,13 +1,11 @@
 """Gerador sintético de registros de população em situação de rua por turno.
 
-Reproduz a lógica do gerador do SAD (scripts/modelo_preditivo_ia.py) com duas
-diferenças deliberadas:
+gerar() produz a família de focos fixos (`sad` no código) e gerar_estrutural(), as três famílias com gamma.
 
 1. A semente de cada turno é determinística (seed + 1000 * índice do turno).
-   O gerador original usava hash(turno), que o Python aleatoriza por processo.
-2. Os ajustes por turno do SAD (vulnerabilidade +1 no centro de manhã;
+2. Os ajustes por turno dos focos fixos (vulnerabilidade +1 no centro de manhã;
    vulnerabilidade e periculosidade 5 no viaduto e na periferia à noite) ficam
-   explícitos e podem ser desligados com cenario="neutro".
+   explícitos; cenario="neutro" os desliga e não é usado no artigo.
 """
 
 from __future__ import annotations

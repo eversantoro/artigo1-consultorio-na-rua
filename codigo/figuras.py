@@ -1,4 +1,4 @@
-﻿"""Figuras do manuscrito a partir de resultados/ (rodar depois de experimentos.py e resumir.py)."""
+"""Figuras do manuscrito a partir de resultados/ (rodar depois de experimentos.py e resumir.py)."""
 
 from pathlib import Path
 
@@ -8,6 +8,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from matplotlib.ticker import FuncFormatter
 
 import modelo as m
 
@@ -24,6 +25,10 @@ ROTULO_PLANO = {
     "indice": ("índice", "o"), "rodizio": ("rodízio", "D"),
     "modelo": ("modelo", "*"), "modelo_eq1": ("modelo, $f=1$", "s"), "modelo_eq2": ("modelo, $f=2$", "^"),
 }
+
+
+def virgula(x: float, casas: int) -> str:
+    return f"{x:.{casas}f}".replace(".", ",")
 
 
 def salvar(fig, nome: str) -> None:
@@ -47,6 +52,7 @@ def mapa() -> None:
         ax.set_xlabel("km (leste)")
         ax.legend(loc="lower left", fontsize=6, frameon=False, handletextpad=0.2, markerscale=1.5)
         ax.set_aspect("equal")
+        ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: virgula(v, 1)))
     eixos[0].set_ylabel("km (norte)")
     salvar(fig, "fig_mapa_zonas")
 
@@ -57,7 +63,7 @@ def _ternario(w: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
 
 def triangulo() -> None:
     fig, eixos = plt.subplots(1, 2, figsize=(7.0, 3.7))
-    for ax, fam, titulo in zip(eixos, ("sad", "gamma_pos"), ("Família SAD", r"Família $\gamma=+0{,}7$")):
+    for ax, fam, titulo in zip(eixos, ("sad", "gamma_pos"), ("Focos fixos", r"$\gamma=+0{,}7$")):
         dados = np.load(RES / f"pesos_{fam}_NOITE.npz")
         x, y = _ternario(dados["pesos"])
         z = pd.read_csv(RES / f"zonas_{fam}_NOITE.csv")
@@ -65,7 +71,7 @@ def triangulo() -> None:
             sel = dados["vencedor"] == k
             if sel.any():
                 ax.scatter(x[sel], y[sel], s=2, c=CORES[k], alpha=0.6, linewidths=0,
-                           label=f"zona {k + 1} (n={int(z.n[k])}, p={z.p_med[k]:.2f}): {z.b1_media[k]:.0%}")
+                           label=f"zona {k + 1} (n={int(z.n[k])}, $\\bar{{p}}$={virgula(z.p_med[k], 2)}): {z.b1_media[k]:.0%}")
         for nome, marca in (("referencia", "*"), ("iguais", "o"), ("seguranca_frente", "s")):
             w, _ = m.pesos_ahp(*m.JULGAMENTOS[nome])
             px, py = _ternario(w[None, :])

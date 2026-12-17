@@ -1,6 +1,7 @@
 """IC 95% por bootstrap de geografia: as 3 instâncias gamma de uma semente são reamostradas juntas."""
+from pathlib import Path
 import pandas as pd, numpy as np
-d=pd.read_csv('resultados/rodada4_justos.csv')
+d=pd.read_csv(Path(__file__).resolve().parent.parent/'resultados'/'rodada4_justos.csv')
 k=['familia','semente','politica']
 v=d.pivot_table(index=k,columns='plano',values='valor').reset_index()
 v['cl']=np.where(v.familia.str.startswith('gamma'),'g',v.familia)+v.semente.astype(str)

@@ -1,4 +1,4 @@
-"""Substitui, nos CSVs de resultados/, as linhas da família neutra pelas da família SP.
+"""Junta aos CSVs de resultados/ as linhas da família de São Paulo, no lugar das de uma execução anterior.
 
 Entrada: resultados/parcial_sp/*.csv (python experimentos.py 30 sp; python rodada4.py 30 sp).
 """
@@ -17,7 +17,7 @@ ARQUIVOS = ("zonas_por_semente", "alocacao_por_semente", "equidade_viabilidade",
 def main() -> None:
     for nome in ARQUIVOS:
         atual = pd.read_csv(SAIDA / f"{nome}.csv")
-        atual = atual[~atual["familia"].isin(["neutro", "sp"])]
+        atual = atual[atual["familia"] != "sp"]
         novo = SAIDA / "parcial_sp" / f"{nome}.csv"
         if novo.exists():
             try:

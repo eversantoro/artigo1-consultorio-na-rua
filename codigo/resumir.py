@@ -8,13 +8,19 @@ import numpy as np
 import pandas as pd
 
 SAIDA = Path(__file__).resolve().parent.parent / "resultados"
-ORDEM_FAM = ["sad", "neutro", "gamma_neg", "gamma_0", "gamma_pos"]
 ORDEM_PLANO = ["densidade", "densidade_filtro", "vulnerabilidade", "aleatoria", "indice", "rodizio",
                "modelo", "modelo_eq1", "modelo_eq2"]
 
 
 def q(s: pd.Series, a: float) -> float:
     return float(s.quantile(a))
+
+
+def ler_alocacao() -> pd.DataFrame:
+    """Como no artigo, a fração de elegíveis visitados usa só as instâncias com algum elegível."""
+    a = pd.read_csv(SAIDA / "alocacao_por_semente.csv")
+    a["frac_elegiveis_visitados"] = a["frac_elegiveis_visitados"].where(a["elegiveis"] > 0)
+    return a
 
 
 def zonas() -> pd.DataFrame:
@@ -29,7 +35,7 @@ def zonas() -> pd.DataFrame:
 
 
 def alocacao() -> tuple[pd.DataFrame, pd.DataFrame]:
-    a = pd.read_csv(SAIDA / "alocacao_por_semente.csv")
+    a = ler_alocacao()
     base = a[a.variacao == "base"].copy()
     ref = base[base.plano == "modelo"].set_index(["familia", "semente", "politica"])["valor"]
     base["valor_rel"] = base.apply(lambda l: l.valor / ref[(l.familia, l.semente, l.politica)], axis=1)
@@ -56,13 +62,16 @@ def alocacao() -> tuple[pd.DataFrame, pd.DataFrame]:
 
 def equidade() -> pd.DataFrame:
     v = pd.read_csv(SAIDA / "equidade_viabilidade.csv")
-    a = pd.read_csv(SAIDA / "alocacao_por_semente.csv")
+    a = ler_alocacao()
     a = a[a.variacao == "base"]
+    eleg = a[a.plano == "modelo"].set_index(["familia", "semente", "politica"])["elegiveis"]
     val = a.pivot_table(index=["familia", "semente", "politica"], columns="plano", values="valor")
     linhas = []
     for (fam, pol, f), d in v.groupby(["familia", "politica", "f"]):
         preco = []
         for s in d[d.viavel_modelo].semente:
+            if eleg.loc[(fam, s, pol)] == 0:  # sem elegível não há piso, e o preço não se define
+                continue
             b, e = val.loc[(fam, s, pol), "modelo"], val.loc[(fam, s, pol), f"modelo_eq{f}"]
             preco.append((b - e) / b)
         linhas.append({"familia": fam, "politica": pol, "f": f, "viavel": d.viavel_modelo.mean(),
@@ -74,7 +83,7 @@ def equidade() -> pd.DataFrame:
 
 
 def sensibilidade() -> pd.DataFrame:
-    a = pd.read_csv(SAIDA / "alocacao_por_semente.csv")
+    a = ler_alocacao()
     a = a[a.viavel & a.plano.isin(["densidade", "densidade_filtro", "indice", "modelo", "modelo_eq1"])]
     return a.groupby(["variacao", "politica", "plano"]).agg(
         n=("valor", "size"), risco=("risco_medio", "mean"), acima=("visitas_acima", "mean"),

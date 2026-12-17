@@ -23,10 +23,10 @@ CINZA = "#6b7280"
 
 # plano -> (rótulo, deslocamento do rótulo em pontos por protocolo)
 PLANOS = {
-    "densidade": ("Densidade", {"rotina": (9, -3), "reforco": (9, -3)}),
+    "densidade": ("Densidade", {"rotina": (12, -3), "reforco": (-10, -3)}),
     "densidade_custo": ("Densidade$/r_j$", {"reforco": (9, -3)}),
     "densidade_filtro": ("Dens. com filtro", {"rotina": (8, -3), "reforco": (0, -8)}),
-    "vulnerabilidade": ("Vulnerabilidade", {"rotina": (9, -3), "reforco": (9, -3)}),
+    "vulnerabilidade": ("Vulnerabilidade", {"rotina": (12, -3), "reforco": (10, -3)}),
     "vulnerabilidade_custo": ("Vulnerab.$/r_j$", {"reforco": (9, -3)}),
     "indice_filtro": ("Índice com filtro", {"rotina": (8, -3), "reforco": (-8, 6)}),
     "exato": ("Modelo, $f=0$", {"rotina": (-9, 6), "reforco": (9, 3)}),
@@ -92,9 +92,10 @@ def main() -> None:
     marcas = [plt.scatter([], [], s=area(0), facecolor="white", edgecolor=TINTA, linewidth=1.1)]
     marcas += [plt.scatter([], [], s=area(v), facecolor=TINTA, edgecolor=TINTA) for v in (2, 5, 10)]
     fig.legend(marcas, ["0", "2", "5", "10"], title="Visitas acima do limiar de perigo", ncol=4, frameon=False,
-               loc="lower center", bbox_to_anchor=(0.5, -0.02), fontsize=8, title_fontsize=8,
+               loc="lower center", bbox_to_anchor=(0.5, 0.0), fontsize=8, title_fontsize=8,
                columnspacing=1.6, handletextpad=0.4)
-    fig.tight_layout(rect=(0, 0.1, 1, 1))
+    fig.tight_layout(rect=(0, 0.12, 1, 1))
+    (RAIZ / "figuras").mkdir(exist_ok=True)
     for ext in ("pdf", "png"):
         fig.savefig(RAIZ / "figuras" / f"fig_valor_cobertura.{ext}", dpi=300)
 

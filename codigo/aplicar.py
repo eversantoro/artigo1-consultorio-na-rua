@@ -5,7 +5,7 @@ Uso:
                                     [--reforco] [--piso 1] [--saida pasta]
 
 Colunas obrigatórias: turno (MANHA, TARDE, NOITE), longitude, latitude (WGS 84),
-nivel_vulnerabilidade (1-5), nivel_periculosidade (1-5). Os códigos seguem o Apêndice A do manuscrito.
+nivel_vulnerabilidade (1-5), nivel_periculosidade (1-5). Os códigos seguem a Tabela S1 do material suplementar.
 Nenhuma coluna identificadora é lida; as saídas são agregadas por microterritório de lado --lado metros.
 """
 

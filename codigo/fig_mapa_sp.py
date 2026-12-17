@@ -4,7 +4,7 @@ Grava figuras/fig_mapa_sp.{pdf,png}. Cada quadrado é uma célula de 500 m com p
 censo de 2021; a cor é o número de turnos (0 a 3) em que a célula fica acima do limiar
 p* = 4, isto é, no quintil mais violento da cidade. Células com menos de 5 pessoas
 ficam em cinza, sem o nível de perigo, pela regra de não divulgação. O número marca a mediana de cada
-território (1 a 11: centro e arredores; 12 a 21: periferia); no centro, o número que cairia sobre outro
+território (1 a 11: centro e arredores; 12 a 21: demais); no centro, o número que cairia sobre outro
 é deslocado e ligado à mediana por um traço.
 """
 

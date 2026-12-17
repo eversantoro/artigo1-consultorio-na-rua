@@ -8,13 +8,13 @@ True    0  141      141      0.0
         1  141      123      0.0
 
 ===== limite de duplas H*floor(E/kappa), protocolo reforçado
-E=1 sem_limite: f=1 viável 25/141 (sintéticas 4/120) | perda máx. do índice/r 0.00285 | visitas acima (modelo) 0.71 | máx. visitas reforçadas 10
+E=1 sem_limite: f=1 viável 25/141 (sintéticas 4/120) | perda máx. do índice/r 0.00285 | visitas acima (modelo) 0.71 | máx. visitas reforçadas 10 | visitas acima (densidade) 4.21
    viável por família: {'gamma_0': 0.07, 'gamma_neg': 0.07, 'gamma_pos': 0.0, 'sad': 0.0, 'sp': 1.0}
-E=1 com_limite: f=1 viável 13/141 (sintéticas 4/120) | perda máx. do índice/r 0.00000 | visitas acima (modelo) 0.00 | máx. visitas reforçadas 0
+E=1 com_limite: f=1 viável 13/141 (sintéticas 4/120) | perda máx. do índice/r 0.00000 | visitas acima (modelo) 0.00 | máx. visitas reforçadas 0 | visitas acima (densidade) 0.00
    viável por família: {'gamma_0': 0.07, 'gamma_neg': 0.07, 'gamma_pos': 0.0, 'sad': 0.0, 'sp': 0.43}
-E=3 sem_limite: f=1 viável 139/141 (sintéticas 118/120) | perda máx. do índice/r 0.00079 | visitas acima (modelo) 5.45 | máx. visitas reforçadas 30
+E=3 sem_limite: f=1 viável 139/141 (sintéticas 118/120) | perda máx. do índice/r 0.00079 | visitas acima (modelo) 5.45 | máx. visitas reforçadas 30 | visitas acima (densidade) 11.87
    viável por família: {'gamma_0': 1.0, 'gamma_neg': 1.0, 'gamma_pos': 0.97, 'sad': 0.97, 'sp': 1.0}
-E=3 com_limite: f=1 viável 137/141 (sintéticas 116/120) | perda máx. do índice/r 0.00079 | visitas acima (modelo) 5.13 | máx. visitas reforçadas 20
+E=3 com_limite: f=1 viável 137/141 (sintéticas 116/120) | perda máx. do índice/r 0.00079 | visitas acima (modelo) 5.13 | máx. visitas reforçadas 20 | visitas acima (densidade) 10.82
    viável por família: {'gamma_0': 1.0, 'gamma_neg': 1.0, 'gamma_pos': 0.9, 'sad': 0.97, 'sp': 1.0}
 
 ===== retorno saturante: tabela de planos (médias; Eleg. só instâncias com elegível)

@@ -23,7 +23,7 @@ python rodada4.py 30 sp
 python mesclar_sp.py             # junta os resultados de São Paulo aos CSVs de ../resultados/
 python sp_robustez.py            # variantes de São Paulo
 python sensibilidade.py          # banda do núcleo e lado do microterritório
-python numeros.py                # números do texto -> ../resultados/numeros.txt
+python numeros.py                # números do texto e das Tabelas S2 e S3 -> ../resultados/numeros.txt
 python fig_valor_cobertura.py    # Figura 1
 python sup_sp_tabela.py          # tabela das variantes de São Paulo
 python fig_mapa_sp.py            # Figura 2 (territórios de São Paulo)

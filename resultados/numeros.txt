@@ -190,6 +190,19 @@ nu_7          1.00    1.00
 theta_0.5     0.87    1.00
 theta_0.9     0.87    1.00
 
+===== Tabela S3: preço (%) e viabilidade do piso f=1, só nas 120 instâncias sintéticas
+caso-base viável: {'reforco': 0.85, 'rotina': 1.0} | PE: ver 'rotina/reforco PE f=1 ... sintéticas' acima
+               PE         viavel       
+politica  reforco rotina reforco rotina
+variacao                               
+c_24         14.6    7.7    0.85   1.00
+c_6          10.7    1.7    0.85   1.00
+kappa_3      15.2    NaN    0.43    NaN
+nu_3          NaN   19.6    0.00   0.22
+nu_7          4.1    0.7    1.00   1.00
+theta_0.5     7.1    1.9    0.85   1.00
+theta_0.9    21.6   10.3    0.85   1.00
+
 ===== limiar e equipes (alocacao)
 p3.5 acima reforço: {'densidade': 10.4, 'modelo': 4.3} | f=1 viável: {'reforco': 0.75, 'rotina': 1.0}
 base acima reforço: {'densidade': 8.6, 'modelo': 2.7} | f=1 viável: {'reforco': 0.87, 'rotina': 1.0}

@@ -155,6 +155,14 @@ pv["viavel"] = via["viavel"]
 pv["pe"] = (pv.exato - pv.exato_f1) / pv.exato
 print(pv[(pv.eleg > 0) & pv.viavel].groupby(["variacao", "politica"]).pe.mean().mul(100).round(1).unstack())
 print(pv.groupby(["variacao", "politica"]).viavel.mean().round(2).unstack())
+titulo("Tabela S3: preço (%) e viabilidade do piso f=1, só nas 120 instâncias sintéticas")
+vb = v[(v.f == 1) & (v.familia != "sp")]
+print("caso-base viável:", vb.groupby("politica").viavel_modelo.mean().round(2).to_dict(),
+      "| PE: ver 'rotina/reforco PE f=1 ... sintéticas' acima")
+ps = pv.reset_index()
+ps = ps[ps.familia != "sp"]
+print(pd.concat({"PE": ps[(ps.eleg > 0) & ps.viavel.astype(bool)].groupby(["variacao", "politica"]).pe.mean().mul(100).round(1).unstack(),
+                 "viavel": ps.groupby(["variacao", "politica"]).viavel.mean().round(2).unstack()}, axis=1))
 titulo("limiar e equipes (alocacao)")
 for var in ("p3.5", "base", "p4.5", "equipes1", "equipes3"):
     d = a[a.variacao == var]

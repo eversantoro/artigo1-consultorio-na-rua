@@ -30,7 +30,7 @@ PLANOS = {
     "vulnerabilidade_custo": ("Vulnerab.$/r_j$", {"reforco": (9, -3)}),
     "indice_filtro": ("Índice com filtro", {"rotina": (8, -3), "reforco": (-8, 6)}),
     "exato": ("Modelo, $f=0$", {"rotina": (-9, 6), "reforco": (9, 3)}),
-    "exato_f1": ("Modelo, $f=1$", {"rotina": (-9, 7), "reforco": (-9, 7)}),
+    "exato_f1": ("Modelo, $f=1$", {"rotina": (-9, 7), "reforco": (9, 2)}),
 }
 
 

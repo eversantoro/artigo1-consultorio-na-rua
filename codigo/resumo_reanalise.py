@@ -22,10 +22,11 @@ for eq in (1, 3):
         ex = s[s.plano == "exato"].set_index(["familia", "semente"])
         f1 = s[s.plano == "exato_f1"].set_index(["familia", "semente"])
         ind = s[s.plano == "indice"].set_index(["familia", "semente"])
+        den = s[s.plano == "densidade"]
         sint = ex.index.get_level_values(0) != "sp"
         p(f"E={eq} {lim}: f=1 viável {int(f1.viavel.sum())}/141 (sintéticas {int(f1.viavel[sint].sum())}/120) | "
           f"perda máx. do índice/r {(1 - ind.valor / ex.valor).max():.5f} | visitas acima (modelo) {ex.visitas_acima.mean():.2f} | "
-          f"máx. visitas reforçadas {ex.visitas_acima.max():.0f}")
+          f"máx. visitas reforçadas {ex.visitas_acima.max():.0f} | visitas acima (densidade) {den.visitas_acima.mean():.2f}")
         p("   viável por família: " + str(f1.groupby(level=0).viavel.mean().round(2).to_dict()))
 
 s = L("saturante")
